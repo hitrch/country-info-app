@@ -1,1 +1,13 @@
-<p>country-widget works!</p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+  @for(country of randomCountries; track country.countryCode) {
+    <mat-card [routerLink]="['/country', country.countryCode]">
+      <mat-card-title>{{ country.name }}</mat-card-title>
+      <mat-card-content>
+        <p *ngIf="nextHolidays[country.countryCode] as holiday">
+          Next Holiday: <strong>{{ holiday.name }}</strong> — {{ holiday.date }}
+        </p>
+        <p *ngIf="!nextHolidays[country.countryCode]">No upcoming holidays</p>
+      </mat-card-content>
+    </mat-card>
+  }
+</div>
