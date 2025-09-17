@@ -6,12 +6,11 @@
     [formControl]="searchControl"
     [matAutocomplete]="auto"
   />
-  <mat-autocomplete
-    #auto="matAutocomplete"
-    [displayWith]="displayFn"
-  >
+  <mat-autocomplete #auto="matAutocomplete" [displayWith]="displayFn">
     @for (country of filteredCountries$ | async; track country.countryCode) {
-      <mat-option [value]="country" [routerLink]="['/country', country.countryCode]">{{country.name}}</mat-option>
+      <mat-option [value]="country" [routerLink]="['/country', country.countryCode]">{{
+        country.name
+      }}</mat-option>
     }
   </mat-autocomplete>
 </mat-form-field>

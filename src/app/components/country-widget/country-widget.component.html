@@ -1,5 +1,5 @@
 <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-  @for(country of randomCountries; track country.countryCode) {
+  @for (country of randomCountries; track country.countryCode) {
     <mat-card [routerLink]="['/country', country.countryCode]">
       <mat-card-title>{{ country.name }}</mat-card-title>
       <mat-card-content>

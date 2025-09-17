@@ -1,4 +1,4 @@
 export const environment = {
   production: true,
-  apiBase: 'https://date.nager.at/api/v3'
+  apiBase: 'https://date.nager.at/api/v3',
 }

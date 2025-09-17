@@ -8,12 +8,10 @@
         {{ y }}
       </button>
     }
-
   </div>
 
   <mat-card>
     <table mat-table [dataSource]="holidays" class="mat-elevation-z2 w-full">
-
       <!-- Date Column -->
       <ng-container matColumnDef="date">
         <th mat-header-cell *matHeaderCellDef>Date</th>
@@ -39,7 +37,7 @@
       </ng-container>
 
       <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
-      <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+      <tr mat-row *matRowDef="let row; columns: displayedColumns"></tr>
     </table>
 
     <!-- Empty state -->
