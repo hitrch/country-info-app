@@ -50,10 +50,6 @@ cd country-holidays-app
 
 npm install
 
-3. (Optional) If you want to run Tailwind JIT compilation, ensure tailwindcss is installed:
-npm install -D tailwindcss postcss autoprefixer
-npx tailwindcss init
-
 ---
 
 ## Running the App:
